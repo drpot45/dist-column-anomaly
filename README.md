@@ -1,5 +1,6 @@
 # dist-column-anomaly
 sources :
+
 [1] Wagner, D., Hartung, F., Arweiler, J., Muraleedharan, A., Jungjohann, I., Nair, A., Reithermann, S., Schulz, R., Bortz, M., 
 Neider, D., Leitte, H., Pfeffinger, J., Mandt, S., Fellenz, S., Katz, T., Jirasek, F., Burger, J., Hasse, H., & Kloft, M. (2025). 
 NoBOOM: Chemical Process Datasets for Industrial Anomaly Detection. Advances in Neural Information Processing Systems, 
